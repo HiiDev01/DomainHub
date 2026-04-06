@@ -1,0 +1,283 @@
+.dashboard{
+  width: 100%;
+  min-height: 100vh;
+  padding: 0px;
+  background-color: var(  --color-off-white);
+  position: relative;
+  font-family: var( --font-main);
+  user-select: none;
+}
+.sidebarwrap{
+  position: fixed;
+  top: 10;
+  left: 0;
+}
+.dashMain{
+  width: 100%;
+  padding: 2% 10%;
+}
+.dashheading{
+  width: 100%;
+  margin: 0px 0px 30px 0px;
+}
+.dashheading h1{
+  font-size: 2.2rem;
+  color: var(  --color-dark);
+  text-transform: capitalize;
+  font-weight: bolder;
+  margin: 0px 0px 5px 0px;
+}
+.dashheading p{
+  font-size: 1.1rem;
+  color: var(--color-gray);
+}
+.dashMainWrap{
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+}
+.DashboardCardWrap{
+  width: 75%;
+  padding: 20px;
+}
+.DashboardCardCon{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin: 0px 0px 30px 0px;
+}
+.DashboardCardCon .DashboardCard{
+  background-color: var( --color-white);
+  width: 100%;
+  padding: 40px;
+  border-radius: 5px;
+  box-shadow: var(  --shadow-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.DashboardCard > div{
+  text-align: center;
+}
+.DashboardCard > div h1{
+  width: 100%;
+  font-size: 4rem;
+  font-family: var(  --font-heading);
+  font-weight: 500;
+  color: var( --color-primary-dark);
+}
+
+.DashboardCard > div p{
+  font-size: 1.1rem;
+  color: var(--color-gray);
+  font-weight: 400;
+  text-transform: capitalize;
+}
+
+.dashhistory{
+  padding: 0px;
+  background-color: var( --color-white);
+  width: 100%;
+  border-radius: 5px;
+  box-shadow: var(  --shadow-sm);
+  overflow: none;
+  margin: 0px 0px 30px 0px;
+}
+.dashhistory h4{
+  padding: 20px 30px;
+  color: var(  --color-dark);
+  font-weight: 500;
+  border-bottom: 1px solid #ddd;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.dashhistory h4 span{
+  float: right;
+}
+.dashhistory h4 span button{
+  padding: 8px 10px;
+  text-transform: capitalize;
+  font-weight: 600;
+  font-size: 0.9rem;
+  background-color: var(  --color-primary-20);
+  border: none;
+  border-radius: 5px;
+  color: var(--color-primary-dark);
+  cursor: pointer;
+}
+.historyCon{
+  padding: 50px 20px;
+}
+.dashSubCon{
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+}
+.dashSupport{
+  padding: 0px;
+  background-color: var( --color-white);
+  width: 100%;
+  border-radius: 5px;
+  box-shadow: var(  --shadow-sm);
+  overflow: none;
+}
+.dashAffiliate{
+  padding: 0px;
+  background-color: var( --color-white);
+  width: 100%;
+  border-radius: 5px;
+  box-shadow: var(  --shadow-sm);
+  overflow: none;
+}
+.dashSupport h4, .dashAffiliate h4{
+  padding: 20px 30px;
+  color: var(  --color-dark);
+  font-weight: 500;
+  border-bottom: 1px solid #ddd;
+}
+.supportCon{
+  padding: 50px 20px;
+}
+.affiliateCon{
+  padding: 50px 20px;
+}
+
+
+/* =========================
+   LARGE SCREENS (≤1200px)
+========================= */
+@media (max-width: 1400px){
+  .dashMain {
+    padding: 2% 5%;
+  }
+}
+@media (max-width: 1200px) {
+  .dashMain {
+    padding: 5% 2%;
+  }
+
+  .DashboardCardCon {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .DashboardCard > div h1 {
+    font-size: 3rem;
+  }
+}
+
+
+/* =========================
+   TABLETS (≤992px)
+========================= */
+@media (max-width: 980px) {
+  .dashMain {
+    padding: 2% 5%;
+  }
+
+  .dashMainWrap {
+    flex-direction: column;
+    flex-direction: column-reverse;
+  }
+
+  .DashboardCardWrap {
+    width: 100%;
+    padding: 10px;
+  }
+
+  .DashboardCardCon {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .dashSubCon {
+    flex-direction: column;
+  }
+}
+
+
+/* =========================
+   SMALL TABLETS / PHONES (≤768px)
+========================= */
+@media (max-width: 680px) {
+  .dashMain {
+    padding: 5% 20px;
+  }
+
+  .dashheading h1 {
+    font-size: 1.8rem;
+  }
+
+  .dashheading p {
+    font-size: 1rem;
+  }
+
+.DashboardCardCon{
+  display: flex;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  overflow: auto;
+  margin: 0px 0px 30px 0px;
+}
+
+.DashboardCardCon .DashboardCard{
+  background-color: var( --color-white);
+  width: 100%;
+  padding: 10px;
+  border-radius: 5px;
+  box-shadow: var(  --shadow-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.DashboardCard > div{
+  display: flex;
+  align-items: center;
+  text-align: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.DashboardCard > div h1 {
+  font-size: 2.2rem;
+}
+.DashboardCard > div p{
+  font-size: 0.8rem;
+  color: var(--color-gray);
+  font-weight: 400;
+  text-transform: capitalize;
+}
+
+  .historyCon,
+  .supportCon,
+  .affiliateCon {
+    padding: 30px 15px;
+  }
+}
+
+
+/* =========================
+   EXTRA SMALL DEVICES (≤480px)
+========================= */
+@media (max-width: 480px) {
+  .dashMain {
+    padding: 5% 10px;
+  }
+
+  .dashheading h1 {
+    font-size: 1.5rem;
+  }
+
+  .DashboardCard > div h1 {
+    font-size: 2rem;
+  }
+
+
+  .dashhistory h4,
+  .dashSupport h4,
+  .dashAffiliate h4 {
+    padding: 15px;
+    font-size: 0.95rem;
+  }
+}

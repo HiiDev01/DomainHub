@@ -1,0 +1,227 @@
+.dashNavbar {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 10%;
+  background: var(--color-white);
+  color: var( --color-dark);
+  position: relative;
+  font-family: var(--font-main);
+}
+
+/* LEFT SIDE */
+.dashlogo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.dashlogo h1 {
+  font-size: 1.5rem;
+  font-weight: bolder;
+  color: var(  --color-primary-dark);
+}
+
+.dashhamburger {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  border: none;
+  background-color: transparent;
+  color:  var(--color-primary-dark);
+  display: none;
+}
+
+/* RIGHT SIDE */
+.dash_listcontainer{
+    width: max-content;
+}
+.dash_listcontainer .dash_listcontainer_ul {
+    width: 100%;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+
+.dash_listcontainer .dash_listcontainer_li {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  position: relative;
+}
+.dash_listcontainer .dash_listcontainer_li a{
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: transparent;
+  border: none;
+  color: var(--color-primary-dark);
+  cursor: pointer;
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: 0.2s ease;
+  font-size: 0.9rem;
+  text-transform: capitalize;
+}
+/* BUTTONS */
+.dash_listcontainer .dashBtn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: transparent;
+  border: none;
+  color: var(--color-primary-dark);
+  cursor: pointer;
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: 0.2s ease;
+  font-size: 0.9rem;
+  text-transform: capitalize;
+}
+.regBtn{
+    position: relative;
+}
+.profileContainer{
+    width: 250px;
+    position: absolute;
+    content: '';
+    top: 150%;
+    left: 50%;
+    box-shadow: 1px 1px 1px var(--color-light-gray);
+    display: flex;
+    flex-direction: column;
+    background-color:  var(  --color-off-white);
+    border-radius: 5px;
+    box-shadow: var( --shadow-sm);
+    border: 1px solid var(  --border-accent);
+}
+.dash_listcontainer button:hover {
+  background: var(  --color-light-gray);
+}
+
+/* NOTIFICATION DROPDOWN */
+.notifyCon {
+  position: absolute;
+  top: 60px;
+  right: 120px;
+  background: #fff;
+  color: #000;
+  padding: 10px;
+  min-width: 250px;
+  max-width: 300px;
+  border-radius: 8px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+  z-index: 100;
+}
+
+/* PROFILE DROPDOWN */
+
+
+/* PROFILE CONTENT */
+.profileContainer h4 {
+  font-size: 1rem;
+  color: var( --color-dark);
+  padding: 20px 20px;
+  font-weight: bold;
+  text-transform: capitalize;
+}
+
+.profileContainer  ul {
+   list-style: none;
+  margin-bottom: 10px;
+  padding: 10px;
+  border-top: 1px solid #ddd;
+}
+
+.profileContainer ul li {
+  font-size: 14px;
+  padding: 5px 0;
+  cursor: pointer;
+}
+
+.profileContainer  ul li:hover {
+  color: #2563eb;
+}
+
+/* LOGOUT BUTTON */
+.profileContainer .logoutBtn:last-child {
+  text-align: left;
+  background: transparent;
+  border: none;
+  color: var(--color-primary-dark);
+  cursor: pointer;
+  padding: 20px 20px;
+  font-weight: bold;
+  transition: 0.2s ease;
+  font-size: 1rem;
+  border-top: 1px solid #ddd;
+  text-transform: capitalize;
+  
+}
+
+.profileContainer .logoutBtn:last-child:hover {
+  background: #eee;
+}
+@media (max-width: 1669px){
+  .dashNavbar{
+    border-bottom: 1px solid #ddd;
+  }
+  .dashhamburger{
+    display: flex;
+  }
+}
+@media (max-width: 1400px){
+  .dashNavbar{
+    padding: 12px 5%;
+  }
+}
+@media (max-width: 1200px){
+  .dashNavbar{
+    padding: 12px 2%;
+  }
+  .tobehide{
+    display: none;
+  }
+  .profileContainer{
+    width: 250;
+    position: absolute;
+    content: '';
+    top: 130%;
+    left: -40%;
+    box-shadow: 1px 1px 1px var(--color-light-gray);
+    display: flex;
+    flex-direction: column;
+    background-color:  var(  --color-white);
+    border-radius: 5px;
+  }
+  .notifyCon {
+  position: absolute;
+  top: 60px;
+  right: 0px;
+  background: #fff;
+  color: #000;
+  padding: 10px;
+  min-width: 250px;
+  max-width: 300px;
+  border-radius: 8px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+  z-index: 100;
+}
+}
+@media (max-width: 780px){
+  .profileContainer{
+    width: 250;
+    position: absolute;
+    content: '';
+    top: 130%;
+    left: -40%;
+    box-shadow: 1px 1px 1px var(--color-light-gray);
+    display: flex;
+    flex-direction: column;
+    background-color:  var(  --color-white);
+    border-radius: 5px;
+  }
+}

@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Poppins:wght@400;600;700&display=swap');
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  width: 100%;
+  margin: 0x;
+  height: 100vh;
+}
+
+:root {
+
+  --color-primary: #0FB9B1;       
+  --color-primary-dark: #05605c;   
+  --color-primary-light: #6FE3DE;  
+  --color-primary-10: rgba(15, 185, 177, 0.1);
+  --color-primary-20: rgba(15, 185, 177, 0.2);
+  --color-primary-50: rgba(15, 185, 177, 0.5);
+
+
+  --color-white: #FFFFFF;
+  --color-off-white: #F7F9FA;
+  --color-light-gray: #E5E7EB;
+  --color-gray: #6B7280;
+  --color-dark: #1F2937;
+
+
+  --bg-main: var(--color-white);
+  --bg-soft: var(--color-off-white);
+  --bg-accent: var(--color-primary-10);
+
+
+  --text-primary: var(--color-dark);
+  --text-secondary: var(--color-gray);
+  --text-inverse: #FFFFFF;
+  --text-accent: var(--color-primary);
+
+
+  --border-color: var(--color-light-gray);
+  --border-accent: var(--color-primary-20);
+
+
+  --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 10px 25px rgba(0, 0, 0, 0.12);
+
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+
+  --font-main: 'Inter', 'Segoe UI', sans-serif;
+  --font-heading: 'Poppins', sans-serif;
+
+  --text-xs: 12px;
+  --text-sm: 14px;
+  --text-base: 16px;
+  --text-lg: 20px;
+  --text-xl: 24px;
+  --text-2xl: 32px;
+
+
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+
+
+  --transition-fast: 0.2s ease;
+  --transition-smooth: 0.3s ease;
+}
+

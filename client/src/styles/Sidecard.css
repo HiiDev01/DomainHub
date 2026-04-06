@@ -1,0 +1,180 @@
+.sidebar {
+  width: 25%;
+  padding: 20px;
+  font-family: var(--main-font);
+}
+
+.profile {
+  background-color: var(  --color-primary-dark);
+  color: white;
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 80px;
+  padding: 20px;
+  margin: 0px 0px 50px 0px;
+  border-radius: 5px;
+  box-shadow: var(--shadow-sm);
+}
+
+.btn_group {
+  margin-top: 10px;
+}
+.btn_group p{
+    margin: 0px 0px 15px 0px;
+    font-size: 0.9rem;
+    font-weight: 200;
+    color: var(  --color-off-white);
+}
+.dashBtnCon{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.dashBtnUpdate{
+    background-color: var(--color-white);
+    padding: 10px;
+    font-size: 1rem;
+    border: none;
+    color: var(--color-primary-dark);
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+.dashBtnLogout{
+    background-color: transparent;
+    padding: 10px;
+    font-size: 1rem;
+    border: none;
+    color: var(--color-white);
+    font-size: 1rem;
+    font-weight: bold;
+    border: 1px solid var(--color-white);
+    cursor: pointer;
+}
+
+.section {
+    margin: 0px 0px 40px 0px;
+}
+
+.section h4 {
+  margin-bottom: 20px;
+}
+
+.section button.full {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  font-size: 1rem;
+  font-weight: 500;
+  border-radius: 3px;
+  cursor: pointer;
+  background-color: var(--color-white);
+  color: var(--color-primary-dark);
+  box-shadow: var( --shadow-sm);
+  border: none;
+}
+.section a{
+    display: block;
+    font-size:1rem;
+    margin: 0px 0px 6px 0px;
+    text-decoration: none;
+}
+.section .sidelogout{
+    font-size: 1rem;
+    color: var();
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+/* =========================
+   ≤1200px (SMALL DESKTOP)
+========================= */
+@media (max-width: 1200px) {
+  .sidebar {
+    width: 30%;
+    padding: 15px;
+  }
+
+  .profile {
+    gap: 50px;
+    padding: 15px;
+  }
+}
+
+
+/* =========================
+   ≤992px (TABLET)
+========================= */
+@media (max-width: 980px) {
+  .sidebar {
+    width: 100%;
+    padding: 15px;
+  }
+
+  .profile {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+  }
+
+
+
+  .section {
+    margin-bottom: 30px;
+  }
+}
+
+
+/* =========================
+   ≤768px (MOBILE)
+========================= */
+@media (max-width: 680px) {
+  .profile {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 30px;
+  }
+
+  .dashBtnCon {
+    width: 100%;
+  }
+
+  .dashBtnUpdate,
+  .dashBtnLogout {
+    width: 100%;
+    text-align: center;
+  }
+
+  .section a {
+    font-size: 0.95rem;
+  }
+}
+
+
+/* =========================
+   ≤480px (SMALL MOBILE)
+========================= */
+@media (max-width: 480px) {
+  .sidebar {
+    padding: 10px;
+  }
+
+  .profile {
+    padding: 15px;
+  }
+
+  .btn_group p {
+    font-size: 0.8rem;
+  }
+
+  .section h4 {
+    font-size: 1rem;
+  }
+
+  .section a {
+    font-size: 0.9rem;
+  }
+}

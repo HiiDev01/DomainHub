@@ -1,0 +1,208 @@
+.NavContainer{
+    width: 100%;
+    padding: 0px 15%;
+    background-color: var(  --color-white);
+    gap: 60px;
+    display: flex;
+    align-items: center;
+    position: fixed;
+    border-bottom: 1px solid #eee;
+    background-color: var(--color-white);
+}
+.logo{
+    width: max-content;
+}
+.logo h1{
+    font-family: var( --font-main);
+    font-size: 2rem;
+    font-weight: bolder;
+    color: var(--color-primary-dark);
+    text-transform: uppercase;
+}
+.logo h1 span{
+    color: var( --color-dark);
+}
+
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex: 1;
+}
+.navbar ul{
+    list-style: none;
+    display: flex;
+  /*  align-items: center;*/
+    gap: 40px;
+}
+.navbar ul a{
+    text-decoration: none;
+    font-family: var(--font-main);
+    font-weight: 500;
+    text-transform: capitalize;
+    color: var( --color-dark);
+    position: relative;
+    display: inline-block;
+    font-size: 1rem;
+    cursor: pointer;
+    line-height: 40px;
+}
+.navbar ul a::after{
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -18px;
+  width: 100%;
+  height: 2px;
+  background-color: var(--color-primary-dark);
+
+  transform: scaleX(0);
+  transform-origin: left; /* start from left */
+  transition: transform 0.3s ease;
+}
+.navbar ul a:hover::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+.navbar ul a:not(:hover)::after {
+  transform: scaleX(0);
+  transform-origin: right;
+}
+
+.auth{
+    display: flex;
+    align-items: center;
+    padding: 10px 0px;
+    gap: 30px;
+    /*padding: 10px;*/
+}
+.auth a{
+    text-decoration: none;
+    font-family: var(--font-main);
+    font-weight: 500;
+    text-transform: capitalize;
+    display: inline-block;
+    padding: 15px 20px;
+    font-size: 1rem;
+    cursor: pointer; 
+    border-radius: var( --radius-sm);
+}
+.auth a:nth-child(1){
+    color: var( --color-dark);
+    border: 1px solid #eee;
+}
+.auth a:nth-child(2){
+    background-color: var( --color-primary-dark);
+    color: var(--color-white);
+    border: 1px solid #eee;
+}
+.auth a:hover{
+    opacity: 0.9;
+}
+.hamburger{
+    width: 45px;
+    min-height: 45px;
+    border: 1px solid #eee;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 0px 5px;
+    gap: 5px;
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    display: none;
+    transition: all 0.3s ease;
+}
+.bar{
+    height: 5px;
+    background-color: var(--color-primary-dark);
+    width: 100%;
+    transition: transform 0.3s ease;
+    border-radius:  5px;
+}
+.hamburger.active{
+
+}
+.hamburger.active .bar:nth-child(2){
+    display: none;
+}
+.hamburger.active .bar:nth-child(1){
+    transform: translateY(5px) rotate(45deg);
+    transition: transform 0.3s ease;
+}
+.hamburger.active .bar:nth-child(3){
+    transform: translateY(-5px) rotate(-45deg); 
+    transition: transform 0.3s ease;
+}
+
+@media screen and (max-width: 1200px){
+    .NavContainer{
+        width: 100%;
+        padding: 0px 5%;
+        background-color: var(  --color-off-white);
+        gap: 60px;
+        display: flex;
+        align-items: center;
+        border-bottom: 1px solid #eee;
+    }
+}
+@media screen and (max-width: 980px){
+    .NavContainer{
+        width: 100%;
+        min-height: 60px;
+        padding: 1% 2%;
+        background-color: var(  --color-white);
+        gap: 60px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        border-bottom: 1px solid #eee;
+        position: relative;
+    }
+    .navbar {
+        display: flex; 
+        flex-direction: column;
+        gap: 40px;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        width: 100%;
+        background-color: var(--color-off-white);
+        padding: 4% 2%;
+
+        /*hidden state */
+        opacity: 0;
+        transform: translateY(-20px);
+        visibility: hidden;
+        pointer-events: none;
+
+        transition: opacity 0.3s ease, transform 0.3s ease;
+    }
+    .navbar.active{
+        opacity: 1;
+        transform: translateY(0);
+        visibility: visible;
+        pointer-events: auto;
+    }
+    .navbar ul{
+        width: 100%;
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 60px;
+    }
+    .navbar ul a{
+        position: relative;
+        display: inline-block;
+        width: max-content;
+        line-height: 40px;
+    }
+    .hamburger{
+        display: flex;
+    }
+
+    .hamburger.active .bar:nth-child(2){
+        display: none;
+    }
+
+}

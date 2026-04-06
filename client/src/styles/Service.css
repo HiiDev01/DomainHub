@@ -1,0 +1,184 @@
+.ServiceWrap{
+  width: 100%;
+  min-height: 100vh;
+  padding: 0px;
+  background-color: var(  --color-off-white);
+  position: relative;
+  font-family: var( --font-main);
+  user-select: none;
+}
+
+.container {
+  padding: 20px 10%;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  align-items: center;
+  margin: 0px 0px 20px 0px;
+}
+
+.header h1 {
+  font-size: 1.2rem;
+  margin: 0px 0px 10px 0px;
+  color: var(--color-dark);
+}
+
+.breadcrumb {
+  font-size: 14px;
+  color: var(--color-gray);
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.actions input {
+  padding: 12px 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  outline: none;
+}
+
+.add-btn {
+  background: var(--color-primary-dark);
+  color: var(--color-white);
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Card */
+.service-card {
+  background: #fff;
+  margin-top: 20px;
+  border-radius: 5px;
+  padding: 20px 20px;
+}
+.service-card select{
+    padding: 10px;
+    font-size: 0.9rem;
+    color: var(--color-gray);
+}
+.service-card .table-top > div{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--color-gray);
+    margin: 0px 0px 0px 0px;
+    padding: 10px 20px;
+    background-color: var(--color-white);
+}
+/* Table */
+.table-wrapper {
+  overflow-x: auto;
+  margin-top: 15px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead {
+  background: #fafafa;
+}
+thead th:nth-child(5){
+    visibility: visible;
+}
+th{
+  text-align: left;
+  padding: 30px 20px;
+  border-bottom: 1px solid #eee;
+}
+td {
+    text-align: left;
+    padding: 15px 20px; 
+    border-bottom: 1px solid #eee;
+}
+
+th {
+  color: var(--color-gray);
+  font-weight: 600;
+}
+td  button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+.sub {
+  font-size: 13px;
+  color: #888;
+  margin-top: 3px;
+}
+
+/* Status */
+.status {
+  font-weight: bold;
+}
+
+.status.active {
+  color: green;
+}
+
+.status.expired {
+  color: red;
+}
+
+/* Footer */
+.footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.pagination button {
+  margin-left: 5px;
+  padding: 6px 10px;
+  border: none;
+  background: #eee;
+  cursor: pointer;
+}
+
+.pagination .active {
+  background: #4aa3df;
+  color: white;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .container {
+    padding: 20px 2%;
+  }
+  th, td {
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .actions {
+    width: 100%;
+  }
+
+  .actions input {
+    flex: 1;
+    width: 100%;
+  }
+}
